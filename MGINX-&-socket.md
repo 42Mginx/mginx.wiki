@@ -40,7 +40,7 @@
 |---|---|---|
 |데이터의 흐름|PIPE, Named PIPE|데이터의 흐름이 한쪽으로 흐름(통신을 위해서는 두개가 필요함)|
 |메모리 공간|Message Queue||
-|메모리 공간 자체를 공유|Shared Memory|양방향|
+|메모리 공간|Shared Memory|양방향|
 |메모리 공유에 파일을 이용|Memory Map|양방향|
 |메세지 전송|Socket|양방향, Client & Server 구조로 데이터 통신에 적합|
 
