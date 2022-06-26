@@ -37,7 +37,7 @@
 * Inter Process Communication
 
 |구분|해당하는 IPC|비고|
-|---|---|
+|---|---|---|
 |데이터의 흐름|PIPE, Named PIPE|데이터의 흐름이 한쪽으로 흐름(통신을 위해서는 두개가 필요함)|
 |메모리 공간|Message Queue||
 |메모리 공간 자체를 공유|Shared Memory|양방향|
